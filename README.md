@@ -1,6 +1,6 @@
 ---
 
-# Ciao! Sono Marlon Barzola 👋
+# Ciao! sono Marlon Barzola 👋
 
 Sono un **Full Stack Developer** con 4 anni di esperienza professionale, specializzato nella creazione di soluzioni scalabili in ambito web e mobile. La mia forza è la capacità di spaziare dal Frontend moderno (TS/JS) al Backend robusto (Java/C#), con una profonda conoscenza dell'ecosistema DevOps (Docker/K8s/GitLab CI/CD).
 
