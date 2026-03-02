@@ -67,9 +67,7 @@ Utilizzo quotidianamente i seguenti strumenti per garantire qualità e automazio
 
 ---
 
-### 📫 Contattami
-
-Sono sempre aperto a nuove opportunità e collaborazioni!
+### 📫 Contatti
 
 - 💼 **LinkedIn**: http://www.linkedin.com/in/marlon-barzola
 - 📧 **Email**: m.barzola@outlook.it
